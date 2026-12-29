@@ -1,0 +1,3 @@
+interface:
+  display_name: "文档与章节收录评议"
+  short_description: "分别输出 LLM Wiki 和 RAG 的去重文档清单及全部入选章节"
